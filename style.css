@@ -1,0 +1,119 @@
+/* Reset and base styles */
+body {
+  background: linear-gradient(135deg, #5eead4 0%, #6366f1 100%);
+  min-height: 100vh;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  background: #fff;
+  border-radius: 16px;
+  padding: 32px 24px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.15);
+  width: 100%;
+  max-width: 400px;
+  min-height: 480px;
+  transition: box-shadow 0.5s;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 24px;
+  color: #3b82f6;
+}
+
+button {
+  background: #6366f1;
+  color: #fff;
+  border: none;
+  background-size: 220%;
+  padding: 14px 32px;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 22px;
+  transition: background 0.3s, transform 0.1s;
+}
+
+button:hover {
+  background: #3b82f6;
+  transform: translateY(-2px) scale(1.05);
+}
+
+#quiz-screen {
+  animation: fadeIn 0.5s;
+}
+
+.hide { display: none; 
+align-items: center ;
+justify-content: center;
+}
+
+#timer, #score {
+  font-weight: bold;
+  font-size: 1.05rem;
+  margin-bottom: 12px;
+}
+
+#question {
+  font-size: 1.15rem;
+  margin-bottom: 20px;
+  min-height: 48px;
+}
+
+#answers {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.answer-btn {
+  background: #f3f4f6;
+  color: #222;
+  border: 2px solid #e0e7ef;
+  padding: 11px 10px;
+  font-size: 1rem;
+  border-radius: 7px;
+  transition: background 0.2s;
+}
+
+.answer-btn:hover { background: #d1fae5; }
+
+.answer-btn.correct { background: #bbf7d0; color: #065f46; }
+.answer-btn.wrong { background: #fee2e2; color: #b91c1c; }
+#feedback {
+  font-weight: bold;
+  min-height: 20px;
+  margin-bottom: 10px;
+  height: 22px;
+  transition: all 0.3s;
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; transform: scale(0.96);}
+  100% { opacity: 1; transform: scale(1);}
+}
+#end-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;        /* Center children horizontally */
+  justify-content: center;    /* Center content vertically */
+  min-height: 300px;          /* Give it height to allow vertical centering */
+  text-align: center;         /* Center text inside */
+}
+
+#end-screen h2,
+#end-screen div,
+#end-screen button {
+  margin-bottom: 18px;
+}
+
+#end-screen button {
+  display: block;
+  margin: 0 auto;
+}

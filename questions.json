@@ -1,0 +1,22 @@
+[
+  {
+    "question": "What is the capital of India?",
+    "answers": ["New Delhi", "Mumbai", "Kolkata", "Chennai"],
+    "correct": 0
+  },
+  {
+    "question": "Who painted the Mona Lisa?",
+    "answers": ["Vincent Van Gogh", "Leonardo da Vinci", "Picasso", "Rembrandt"],
+    "correct": 1
+  },
+  {
+    "question": "What is the boiling point of water?",
+    "answers": ["100°C", "90°C", "120°C", "80°C"],
+    "correct": 0
+  },
+  {
+    "question": "Where is the SRKR Engineering College Located?",
+    "answers": ["Bhimavaram","Vijayawada","Undi","Rajahmundry"],
+    "correct": 0
+  }
+]
